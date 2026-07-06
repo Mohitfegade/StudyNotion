@@ -1,0 +1,74 @@
+.navbarlogo{
+    height: 50px;
+    width: 50px;
+}
+.navbarlogodiv{
+    margin-left: 35px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.navbar{
+    background-color: rgb(34, 34, 34);
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navhomeabtcondiv ul{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+}
+
+.navhomeabtcondiv a{
+     color: #E6E6E6;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 6px;
+    text-decoration: none;
+    font-family:  'Trebuchet MS', sans-serif;
+}
+
+.logotext{
+    font-size: 25px;
+    font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #E6E6E6;
+}
+
+.logotext:hover{
+   
+      background: linear-gradient(
+    180deg,
+rgb(239, 238, 238),
+rgb(195, 195, 195),
+rgb(137, 136, 136),
+rgb(75, 75, 75)
+  );
+  transition: 1.5s;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navLogSign{
+    margin-right: 35px;
+}
+
+button{
+background-color: rgb(34, 34, 34);
+    padding: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 6px;
+    border-radius: 8px;
+    border:none;
+    color: #E6E6E6;
+}
